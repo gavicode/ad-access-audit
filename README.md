@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="ad-access-audit · Verde Terminal cover" width="100%" />
+</p>
+
 # ad-access-audit
 
 [Português](README.pt-BR.md) | **English**
