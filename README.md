@@ -6,7 +6,7 @@
 
 [Português](README.pt-BR.md) | **English**
 
-[![CI](https://github.com/gavicoding/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/ad-access-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml)
 ![PowerShell 5.1 | 7+](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -42,7 +42,7 @@ Every finding comes with a plain explanation of the risk and a concrete recommen
 Requirements: Windows PowerShell 5.1 or PowerShell 7+. For live mode, the ActiveDirectory module (RSAT) and any domain user account; no admin rights are needed to read these attributes. Offline mode needs nothing else.
 
 ```powershell
-git clone https://github.com/gavicoding/ad-access-audit.git
+git clone https://github.com/gavicode/ad-access-audit.git
 cd ad-access-audit
 Import-Module ./AdAccessAudit/AdAccessAudit.psd1
 ```

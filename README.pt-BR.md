@@ -6,7 +6,7 @@
 
 **Português** | [English](README.md)
 
-[![CI](https://github.com/gavicoding/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/ad-access-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml)
 ![PowerShell 5.1 | 7+](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blue)
 ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
@@ -42,7 +42,7 @@ Cada achado vem com uma explicação simples do risco e uma recomendação concr
 Requisitos: Windows PowerShell 5.1 ou PowerShell 7+. Para consultar o domínio ao vivo, o módulo ActiveDirectory (RSAT) e qualquer usuário do domínio; não precisa de permissão de administrador para ler esses atributos. O modo offline não precisa de mais nada.
 
 ```powershell
-git clone https://github.com/gavicoding/ad-access-audit.git
+git clone https://github.com/gavicode/ad-access-audit.git
 cd ad-access-audit
 Import-Module ./AdAccessAudit/AdAccessAudit.psd1
 ```

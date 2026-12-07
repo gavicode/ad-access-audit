@@ -14,8 +14,8 @@
     PrivateData          = @{
         PSData = @{
             Tags       = @('ActiveDirectory', 'Security', 'Audit', 'IAM', 'LGPD', 'Report')
-            LicenseUri = 'https://github.com/gavicoding/ad-access-audit/blob/main/LICENSE'
-            ProjectUri = 'https://github.com/gavicoding/ad-access-audit'
+            LicenseUri = 'https://github.com/gavicode/ad-access-audit/blob/main/LICENSE'
+            ProjectUri = 'https://github.com/gavicode/ad-access-audit'
         }
     }
 }
